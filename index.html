@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Digital Saathi — Community-Based Digital Literacy &amp; Skill Development</title>
+  <meta name="description" content="Digital Saathi helps communities learn smartphone usage, computer basics, internet, UPI payments, cyber safety, coding, and career skills in Marathi, Hindi, and English." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app-shell">
+    <!-- Left Sidebar Navigation -->
+    <aside class="sidebar" id="sidebar">
+      <div class="brand-box">
+        <svg class="brand-logo" viewBox="0 0 48 48" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <rect width="48" height="48" rx="12" fill="#D97706" />
+          <circle cx="17" cy="18" r="4" fill="#FFFFFF" />
+          <circle cx="31" cy="18" r="4" fill="#FDE68A" />
+          <path d="M10 34C10 28.5 14 25 17 25C20 25 24 28.5 24 34" stroke="#FFFFFF" stroke-width="2.8" stroke-linecap="round" />
+          <path d="M24 34C24 28.5 28 25 31 25C34 25 38 28.5 38 34" stroke="#FDE68A" stroke-width="2.8" stroke-linecap="round" />
+        </svg>
+        <div>
+          <div class="brand-name" data-i18n="brandName">Digital Saathi</div>
+          <div class="brand-sub" data-i18n="brandSub">Learn • Practice • Grow Safely</div>
+        </div>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Learning Modules">
+        <button type="button" class="side-btn active" data-panel="overview" data-i18n="navOverview">Overview &amp; Progress</button>
+        <button type="button" class="side-btn" data-panel="literacy" data-i18n="navLiteracy">Basic Digital Literacy</button>
+        <button type="button" class="side-btn" data-panel="payments" data-i18n="navPayments">Online Payments (UPI)</button>
+        <button type="button" class="side-btn" data-panel="skills" data-i18n="navSkills">Skill Development</button>
+        <button type="button" class="side-btn" data-panel="cyber" data-i18n="navCyber">Cyber Safety</button>
+        <button type="button" class="side-btn" data-panel="community" data-i18n="navCommunity">Community Support</button>
+        <button type="button" class="side-btn" data-panel="outcomes" data-i18n="navOutcomes">Expected Outcomes</button>
+      </nav>
+
+      <!-- Learning Progress Widget -->
+      <div class="progress-widget">
+        <div class="progress-widget-title" data-i18n="sidebarProgressTitle">Your Learning Progress</div>
+        <div class="progress-bar-track">
+          <div class="progress-bar-fill" id="progressBarFill"></div>
+        </div>
+        <div class="progress-meta">
+          <span><strong id="progressCount">0 / 9</strong> <span data-i18n="progressDoneText">lessons completed</span></span>
+          <button type="button" class="reset-link-btn" id="resetProgressBtn" data-i18n="sidebarProgressReset">Reset Progress</button>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace Area -->
+    <div class="main-area">
+      <header class="topbar">
+        <div style="display:flex; align-items:center; gap:10px; flex-wrap:wrap;">
+          <button type="button" class="mobile-nav-toggle" id="mobileNavToggle" aria-label="Toggle navigation menu">☰ Menu</button>
+          <span class="topic-pill" data-i18n="topicTag">Community-Based Digital Literacy &amp; Skill Development</span>
+        </div>
+
+        <div class="topbar-right">
+          <div class="lang-group" role="group" aria-label="Language Switcher">
+            <button type="button" class="lang-btn" data-lang="mr">मराठी</button>
+            <button type="button" class="lang-btn" data-lang="hi">हिन्दी</button>
+            <button type="button" class="lang-btn active" data-lang="en">English</button>
+          </div>
+        </div>
+      </header>
+
+      <main class="workspace-content">
+        <!-- Panel 1: Overview -->
+        <section class="panel active" id="panel-overview">
+          <div class="hero-card">
+            <span class="hero-eyebrow" data-i18n="heroEyebrow">Bridging the Digital Divide Together</span>
+            <h1 data-i18n="heroTitle">Digital Saathi</h1>
+            <p data-i18n="heroDesc">
+              Digital Saathi is a community-based digital literacy platform built to help every citizen learn smartphone usage, computer basics, safe internet browsing, UPI payments, cyber safety, and career-ready technical skills.
+            </p>
+            <div class="hero-btns">
+              <button type="button" class="btn btn-amber" data-panel="literacy" data-i18n="heroStartBtn">Start Basic Literacy</button>
+              <button type="button" class="btn btn-ghost-light" data-panel="community" data-i18n="heroCommunityBtn">Find Volunteer Support</button>
+            </div>
+          </div>
+
+          <div class="section-head">
+            <h2 data-i18n="quickModulesTitle">Explore Learning Modules</h2>
+          </div>
+
+          <div class="cards-grid">
+            <div class="card">
+              <span class="badge">01</span>
+              <h3 data-i18n="navLiteracy">Basic Digital Literacy</h3>
+              <p data-i18n="literacyDesc"></p>
+              <button type="button" class="btn btn-teal" style="margin-top:auto;" data-panel="literacy" data-i18n="btnOpenModule">Open Module →</button>
+            </div>
+            <div class="card">
+              <span class="badge teal">02</span>
+              <h3 data-i18n="navPayments">Online Payments (UPI)</h3>
+              <p data-i18n="paymentsDesc"></p>
+              <button type="button" class="btn btn-teal" style="margin-top:auto;" data-panel="payments" data-i18n="btnOpenModule">Open Module →</button>
+            </div>
+            <div class="card">
+              <span class="badge">03</span>
+              <h3 data-i18n="navSkills">Skill Development</h3>
+              <p data-i18n="skillsDesc"></p>
+              <button type="button" class="btn btn-teal" style="margin-top:auto;" data-panel="skills" data-i18n="btnOpenModule">Open Module →</button>
+            </div>
+            <div class="card">
+              <span class="badge teal">04</span>
+              <h3 data-i18n="navCyber">Cyber Safety</h3>
+              <p data-i18n="cyberDesc"></p>
+              <button type="button" class="btn btn-teal" style="margin-top:auto;" data-panel="cyber" data-i18n="btnOpenModule">Open Module →</button>
+            </div>
+            <div class="card">
+              <span class="badge">05</span>
+              <h3 data-i18n="navCommunity">Community Support</h3>
+              <p data-i18n="communityDesc"></p>
+              <button type="button" class="btn btn-teal" style="margin-top:auto;" data-panel="community" data-i18n="btnOpenModule">Open Module →</button>
+            </div>
+            <div class="card">
+              <span class="badge teal">06</span>
+              <h3 data-i18n="navOutcomes">Expected Outcomes</h3>
+              <p data-i18n="outcomesDesc"></p>
+              <button type="button" class="btn btn-teal" style="margin-top:auto;" data-panel="outcomes" data-i18n="btnOpenModule">Open Module →</button>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panel 2: Basic Digital Literacy -->
+        <section class="panel" id="panel-literacy">
+          <div class="section-head">
+            <h2 data-i18n="literacyTitle">Basic Digital Literacy</h2>
+            <p data-i18n="literacyDesc"></p>
+          </div>
+          <div class="lessons-stack" id="literacyList"></div>
+        </section>
+
+        <!-- Panel 3: Online Payment Awareness -->
+        <section class="panel" id="panel-payments">
+          <div class="section-head">
+            <h2 data-i18n="paymentsTitle">Online Payment Awareness</h2>
+            <p data-i18n="paymentsDesc"></p>
+          </div>
+          <div class="lessons-stack" id="paymentsList"></div>
+
+          <div class="tool-box">
+            <h3 data-i18n="upiQuizTitle">Quick UPI Safety Check</h3>
+            <p style="margin:0; color:var(--text-muted);" data-i18n="upiQuizDesc"></p>
+            <div class="quiz-prompt" id="upiQuizPrompt"></div>
+            <div style="display:flex; gap:10px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-teal" id="upiSafeBtn" data-i18n="quizBtnSafe">Safe Practice</button>
+              <button type="button" class="btn btn-amber" id="upiRiskyBtn" data-i18n="quizBtnRisky">Unsafe / Scam</button>
+            </div>
+            <div class="quiz-feedback" id="upiQuizFeedback" style="display:none;"></div>
+          </div>
+        </section>
+
+        <!-- Panel 4: Skill Development -->
+        <section class="panel" id="panel-skills">
+          <div class="section-head">
+            <h2 data-i18n="skillsTitle">Skill Development &amp; Career Resources</h2>
+            <p data-i18n="skillsDesc"></p>
+          </div>
+          <div class="filter-pills" id="skillFilters">
+            <button type="button" class="filter-pill active" data-skill-cat="all" data-i18n="filterAll">All Tracks</button>
+            <button type="button" class="filter-pill" data-skill-cat="computer" data-i18n="filterComputer">Computer Skills</button>
+            <button type="button" class="filter-pill" data-skill-cat="coding" data-i18n="filterCoding">Basic Coding</button>
+            <button type="button" class="filter-pill" data-skill-cat="career" data-i18n="filterCareer">Career Growth</button>
+          </div>
+          <div class="cards-grid" id="skillsGrid"></div>
+        </section>
+
+        <!-- Panel 5: Cyber Safety Awareness -->
+        <section class="panel" id="panel-cyber">
+          <div class="section-head">
+            <h2 data-i18n="cyberTitle">Cyber Safety Awareness</h2>
+            <p data-i18n="cyberDesc"></p>
+          </div>
+          <div class="emergency-strip" data-i18n="cyberEmergencyBanner"></div>
+          <div class="lessons-stack" id="cyberList"></div>
+
+          <div class="tool-box">
+            <h3 data-i18n="pwToolTitle">Interactive Password Strength Practice</h3>
+            <p style="margin:0; color:var(--text-muted);" data-i18n="pwToolDesc"></p>
+            <input type="text" id="pwPracticeInput" class="pw-input" data-i18n-placeholder="pwPlaceholder" placeholder="Try typing e.g. River@2026Bridge" />
+            <div class="pw-meter-track">
+              <div class="pw-meter-fill" id="pwMeterFill"></div>
+            </div>
+            <div id="pwStatusMsg" style="font-size:0.9rem; font-weight:700;" data-i18n="pwEmpty"></div>
+          </div>
+        </section>
+
+        <!-- Panel 6: Community Learning Support -->
+        <section class="panel" id="panel-community">
+          <div class="section-head">
+            <h2 data-i18n="communityTitle">Community Learning Support</h2>
+            <p data-i18n="communityDesc"></p>
+          </div>
+
+          <h3 style="color:var(--sidebar); margin:0 0 12px;" data-i18n="workshopsHeading">Upcoming Community Training Workshops</h3>
+          <div class="cards-grid" id="workshopsGrid"></div>
+
+          <div class="community-split">
+            <div class="card">
+              <h3 data-i18n="volunteerFormHeading">Connect with a Volunteer / Join as Mentor</h3>
+              <form id="communityForm">
+                <div class="form-group">
+                  <label for="commRole" data-i18n="formRoleLabel">I want to:</label>
+                  <select id="commRole" class="form-control">
+                    <option value="learner" data-i18n="roleLearner">Request Learning Help (Learner)</option>
+                    <option value="volunteer" data-i18n="roleVolunteer">Offer Teaching Support (Volunteer)</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="commName" data-i18n="formNameLabel">Full Name</label>
+                  <input type="text" id="commName" class="form-control" required data-i18n-placeholder="formNamePlaceholder" />
+                </div>
+                <div class="form-group">
+                  <label for="commArea" data-i18n="formAreaLabel">Village / Town / Locality</label>
+                  <input type="text" id="commArea" class="form-control" required data-i18n-placeholder="formAreaPlaceholder" />
+                </div>
+                <div class="form-group">
+                  <label for="commTopic" data-i18n="formTopicLabel">Topic of Interest</label>
+                  <select id="commTopic" class="form-control">
+                    <option value="topicSmartphone" data-i18n="topicSmartphone">Smartphone &amp; Internet Basics</option>
+                    <option value="topicComputer" data-i18n="topicComputer">Computer &amp; Email Skills</option>
+                    <option value="topicUpi" data-i18n="topicUpi">Safe UPI &amp; Payments</option>
+                    <option value="topicCoding" data-i18n="topicCoding">Coding &amp; Career Skills</option>
+                    <option value="topicCyber" data-i18n="topicCyber">Cyber Safety</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="commLang" data-i18n="formLangLabel">Preferred Language</label>
+                  <select id="commLang" class="form-control">
+                    <option value="Marathi">मराठी (Marathi)</option>
+                    <option value="Hindi">हिन्दी (Hindi)</option>
+                    <option value="English">English</option>
+                  </select>
+                </div>
+                <button type="submit" class="btn btn-amber" data-i18n="formSubmitBtn">Submit Request</button>
+                <div class="form-saved-msg" id="commSavedMsg" data-i18n="formSuccessMsg"></div>
+              </form>
+            </div>
+
+            <div class="card">
+              <div class="card-header-row">
+                <h3 data-i18n="requestsHeading">Active Community Connections</h3>
+                <button type="button" class="btn btn-outline" id="clearRequestsBtn" style="padding:5px 10px; font-size:0.78rem;" data-i18n="btnClearRequests">Clear Demo List</button>
+              </div>
+              <div class="lessons-stack" id="requestsList"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- Panel 7: Expected Outcomes -->
+        <section class="panel" id="panel-outcomes">
+          <div class="section-head">
+            <h2 data-i18n="outcomesTitle">Expected Outcomes</h2>
+            <p data-i18n="outcomesDesc"></p>
+          </div>
+          <div class="cards-grid">
+            <div class="card">
+              <span class="badge">01</span>
+              <h3 data-i18n="out1Title">Improved Digital Literacy</h3>
+              <p data-i18n="out1Desc"></p>
+            </div>
+            <div class="card">
+              <span class="badge teal">02</span>
+              <h3 data-i18n="out2Title">Equal Learning Opportunities</h3>
+              <p data-i18n="out2Desc"></p>
+            </div>
+            <div class="card">
+              <span class="badge">03</span>
+              <h3 data-i18n="out3Title">Practical Technical Skills</h3>
+              <p data-i18n="out3Desc"></p>
+            </div>
+            <div class="card">
+              <span class="badge teal">04</span>
+              <h3 data-i18n="out4Title">Safe &amp; Confident Participation</h3>
+              <p data-i18n="out4Desc"></p>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="workspace-footer" data-i18n="footerText">
+        Digital Saathi — Community-Based Digital Literacy &amp; Skill Development. Building a digitally empowered community.
+      </footer>
+    </div>
+  </div>
+
+  <script src="i18n.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
